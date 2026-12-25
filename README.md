@@ -14,7 +14,7 @@ produces a polished LinkedIn post in the selected language.
 
 ![Architecture](assets/Architecture.png)
 
-Demo video: [Watch on YouTube](https://drive.google.com/file/d/1kIIBYwiGfMF011wIGRXU3G4GiU9o3HHd/view?usp=sharing)
+Demo video: [Demo on Google Drive](https://drive.google.com/file/d/1kIIBYwiGfMF011wIGRXU3G4GiU9o3HHd/view?usp=sharing)
 
 ## System Architecture
 
