@@ -1,7 +1,7 @@
 Topic,Language,Category,Routed Agent,Word Count,Latency (s)
-AI in Healthcare,English,TECH,Tech Writer Agent,120,17.48
-Remote Work Productivity,Bengali,TECH,Tech Writer Agent,86,65.72
-Cybersecurity Best Practices,English,TECH,Tech Writer Agent,156,22.39
-Team Leadership Skills,Spanish,GENERAL,General Writer Agent,147,24.8
-The Future of Electric Vehicles,English,TECH,Tech Writer Agent,108,16.2
-Healthy Morning Routines,Bengali,GENERAL,General Writer Agent,105,70.13
+AI in Healthcare,English,TECH,Tech Writer Agent,74,14.4
+Remote Work Productivity,Bengali,GENERAL,General Writer Agent,80,62.75
+Cybersecurity Best Practices,English,TECH,Tech Writer Agent,46,12.93
+Team Leadership Skills,Spanish,GENERAL,General Writer Agent,76,14.03
+The Future of Electric Vehicles,English,TECH,Tech Writer Agent,105,14.95
+Healthy Morning Routines,Bengali,GENERAL,General Writer Agent,83,57.7
