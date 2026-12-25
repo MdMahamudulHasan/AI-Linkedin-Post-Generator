@@ -55,7 +55,7 @@ Every generated post is checked against the specification:
 - Ends with a thoughtful question or call-to-action
 - Written in the user-selected language
 
-![Validation Results](assets/validation_table.png)
+![Validation Results](assets/Output_Validation.jpg)
 
 ## Demonstrated Examples
 
@@ -87,7 +87,7 @@ Additional routing evidence across six test cases is logged in
 
 ### Sample Output (General, Bengali)
 
-![Bengali Demo](assets/demo_general_bengali.png)
+![Bengali Demo](assets/Demo_Bangla.jpg)
 
 ## Project Structure
 
