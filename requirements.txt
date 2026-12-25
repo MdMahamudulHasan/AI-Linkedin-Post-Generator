@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langgraph
+transformers
+accelerate
+bitsandbytes
+gradio
+pandas
